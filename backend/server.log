@@ -1,0 +1,6 @@
+
+> nutriplan-backend@1.0.0 dev
+> tsx watch src/index.ts
+
+Database connected
+Server running on port 3001

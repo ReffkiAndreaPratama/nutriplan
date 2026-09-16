@@ -1,0 +1,1 @@
+import{r as o,j as r,aa as t}from"./index-nhoN9Bu7.js";const l=o.forwardRef(({className:a,...e},s)=>r.jsx("label",{ref:s,className:t("text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70",a),...e}));l.displayName="Label";export{l as L};
